@@ -1,0 +1,55 @@
+{
+  "": {
+    "dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/MacroApp.d",
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/MacroApp.o",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/primary.swiftdeps"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/AppState.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Hotkeys.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Model.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Player.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Reactor.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Recorder.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/ScreenWatcher.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.dia"
+  },
+  "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Views.swift": {
+    "object": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.swift.o",
+    "swiftmodule": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views~partial.swiftmodule",
+    "swift-dependencies": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.swiftdeps",
+    "diagnostics": "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.dia"
+  }
+}

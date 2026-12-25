@@ -1,0 +1,352 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MacroApp-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/sources",
+      "importPath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Hotkeys.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Model.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Player.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Reactor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Recorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/ScreenWatcher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Views.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "MacroApp",
+      "moduleOutputPath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/Modules/MacroApp.swiftmodule",
+      "objects" : [
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.swift.o",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "10",
+        "-serialize-diagnostics",
+        "-O",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "MacroApp_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "macroapp"
+      ],
+      "outputFileMapPath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/Modules/MacroApp.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/AppState.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Hotkeys.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Model.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Player.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Reactor.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Recorder.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/ScreenWatcher.swift",
+        "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Views.swift"
+      ],
+      "tempsPath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MacroApp" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "MacroApp",
+      "-package-name",
+      "macroapp",
+      "-c",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/AppState.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Hotkeys.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Model.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Player.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Reactor.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Recorder.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/ScreenWatcher.swift",
+      "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Views.swift",
+      "-I",
+      "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "10",
+      "-serialize-diagnostics",
+      "-O",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "MacroApp_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "macroapp",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MacroApp" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Hotkeys.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Model.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Player.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Reactor.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Recorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/ScreenWatcher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/Sources/MacroApp/Views.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/sources"
+    },
+    "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Hotkeys.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Model.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Player.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Reactor.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Recorder.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/ScreenWatcher.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.build/Views.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/MacroApp.product/Objects.LinkFileList"
+    },
+    "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/rdb/Documents/projects/MacroApp/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
